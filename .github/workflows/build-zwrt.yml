@@ -96,6 +96,9 @@ jobs:
           ./scripts/feeds install -a
           cp ../patches/020-fix-build-for-kernel-7.3.patch \
             feeds/packages/kernel/fibocom-qmi-wwan/patches/
+          mkdir -p feeds/packages/net/jool/patches
+          cp ../patches/021-fix-jool-kernel-7.3.patch \
+            feeds/packages/net/jool/patches/
 
       - name: Apply .config
         env:
