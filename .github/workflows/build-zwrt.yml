@@ -94,6 +94,8 @@ jobs:
         run: |
           ./scripts/feeds update -a
           ./scripts/feeds install -a
+          cp ../patches/020-fix-build-for-kernel-7.3.patch \
+            feeds/packages/kernel/fibocom-qmi-wwan/patches/
 
       - name: Apply .config
         env:
