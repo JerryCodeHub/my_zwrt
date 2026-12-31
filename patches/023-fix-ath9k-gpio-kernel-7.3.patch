@@ -1,0 +1,15 @@
+From: GitHub Copilot <198982749+Copilot@users.noreply.github.com>
+Subject: [PATCH] ath9k: return success from GPIO set callback
+
+The gpio_chip set callback changed in newer kernels to return int.
+Update the ath9k callback to match the current API and return success.
+
+--- a/drivers/net/wireless/ath/ath9k/gpio.c
++++ b/drivers/net/wireless/ath/ath9k/gpio.c
+@@ -68,2 +68,2 @@
+-static void ath9k_gpio_pin_set(struct gpio_chip *chip, unsigned offset,
+-			       int value)
++static int ath9k_gpio_pin_set(struct gpio_chip *chip, unsigned offset,
++                               int value)
+@@ -74,0 +74,1 @@
++       return 0;
