@@ -6,10 +6,19 @@ Update the ath9k callback to match the current API and return success.
 
 --- a/drivers/net/wireless/ath/ath9k/gpio.c
 +++ b/drivers/net/wireless/ath/ath9k/gpio.c
-@@ -68,2 +68,2 @@
+@@ -68,7 +68,8 @@
 -static void ath9k_gpio_pin_set(struct gpio_chip *chip, unsigned offset,
 -			       int value)
+-{
+-	struct ath_softc *sc = gpiochip_get_data(chip);
+-
+-	ath9k_hw_set_gpio(sc->sc_ah, offset, value);
+-}
 +static int ath9k_gpio_pin_set(struct gpio_chip *chip, unsigned offset,
-+                               int value)
-@@ -74,0 +74,1 @@
-+       return 0;
++			       int value)
++{
++	struct ath_softc *sc = gpiochip_get_data(chip);
++
++	ath9k_hw_set_gpio(sc->sc_ah, offset, value);
++	return 0;
++}
