@@ -99,6 +99,9 @@ jobs:
           mkdir -p feeds/packages/net/jool/patches
           cp ../patches/021-fix-jool-kernel-7.3.patch \
             feeds/packages/net/jool/patches/
+          mkdir -p feeds/packages/libs/libpfring/patches
+          cp ../patches/022-fix-libpfring-kernel-7.3.patch \
+            feeds/packages/libs/libpfring/patches/
 
       - name: Apply .config
         env:
