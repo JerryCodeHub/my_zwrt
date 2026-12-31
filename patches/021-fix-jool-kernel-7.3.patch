@@ -1,11 +1,11 @@
 --- a/src/mod/common/stats.c
 +++ b/src/mod/common/stats.c
-@@ -79,7 +79,7 @@ __u64 *jstat_query(struct jool_stats *stats)
- 	for (i = 0; i < JSTAT_COUNT; i++) {
- 		int cpu;
- 		for_each_possible_cpu(cpu)
--			result[i] += snmp_get_cpu_field(stats->mib, cpu, i);
+@@ -82,2 +82,6 @@ __u64 *jstat_query(struct jool_stats *stats)
+-	for (i = 0; i < JSTAT_COUNT; i++)
+-		result[i] = snmp_fold_field(stats->mib, i);
++	for (i = 0; i < JSTAT_COUNT; i++)
++	{
++		int cpu;
++		for_each_possible_cpu(cpu)
 +			result[i] += per_cpu_ptr(stats->mib, cpu)->mibs[i];
- 	}
- 
- 	return result;
++	}
