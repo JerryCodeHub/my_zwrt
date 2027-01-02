@@ -1,0 +1,392 @@
+Package: btrfs-progs
+Version: 6.11-r3
+Depends: kmod-fs-btrfs, libattr, libblkid1, libc, liblzo2, libmount1, libpthread, libuuid1, zlib
+Provides: btrfs-progs-any
+Source: feeds/packages/utils/btrfs-progs
+License: GPL-2.0-only
+Section: utils
+URL: https://btrfs.readthedocs.io
+Maintainer: Karel Kočí <karel.koci@nic.cz>
+Architecture: aarch64_cortex-a53
+Installed-Size: 2334776
+Description: Btrfs is a new copy on write filesystem for Linux aimed at implementing advanced features while focusing on fault tolerance, repair and easy administration. Initially developed by Oracle, Btrfs is licensed under the GPL and open for contribution from anyone.
+
+Package: cgi-io
+Version: 2026.07.21~31cb3c89-r1
+Depends: libc, libubox20260213, libubus20251202
+Provides: cgi-io-any
+Source: feeds/packages/net/cgi-io
+License: GPL-2.0-or-later
+Section: net
+Maintainer: John Crispin <blogic@openwrt.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20687
+Description: This package contains an cgi utility that is useful for up/downloading files
+
+Package: curl
+Version: 8.23.0-r1
+Depends: libc, libcurl4
+Provides: curl-any
+Source: feeds/packages/net/curl
+License: MIT
+Section: net
+URL: https://curl.se/
+CPE-ID: cpe:/a:haxx:libcurl
+Architecture: aarch64_cortex-a53
+Installed-Size: 163967
+Description: A client-side URL transfer utility
+
+Package: dosfstools
+Version: 4.2-r4
+Depends: libc
+Provides: dosfstools-any
+Source: feeds/packages/utils/dosfstools
+License: GPL-3.0-or-later
+Section: utils
+URL: https://github.com/dosfstools
+CPE-ID: cpe:/a:dosfstools_project:dosfstools
+Maintainer: Álvaro Fernández Rojas <noltari@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 148069
+Description: The dosfstools package includes the mkfs.fat and fsck.fat utilities, which respectively make and check MS-DOS FAT filesystems.
+
+Package: exfat-fsck
+Version: 1.2.9-r1
+Depends: libc
+Provides: exfat-fsck-any
+Source: feeds/packages/utils/exfatprogs
+License: GPL-2.0-only
+Section: utils
+URL: https://github.com/exfatprogs/exfatprogs
+CPE-ID: cpe:/a:namjaejeon:exfatprogs
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 54158
+Description: Utility for checking/repairing an exFAT File System
+
+Package: exfat-mkfs
+Version: 1.2.9-r1
+Depends: libc
+Provides: exfat-mkfs-any
+Source: feeds/packages/utils/exfatprogs
+License: GPL-2.0-only
+Section: utils
+URL: https://github.com/exfatprogs/exfatprogs
+CPE-ID: cpe:/a:namjaejeon:exfatprogs
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 45086
+Description: Utility for creating an exFAT File System
+
+Package: frpc
+Version: 0.66.0-r1
+Depends: libc
+Provides: frpc-any
+Source: feeds/packages/net/frp
+License: Apache-2.0
+Section: net
+URL: https://github.com/fatedier/frp
+Architecture: aarch64_cortex-a53
+Installed-Size: 15030635
+Description: frpc is a fast reverse proxy client to help you expose a local server behind a NAT or firewall to the internet.
+
+Package: htop
+Version: 3.5.3-r1
+Depends: libc, libncurses6
+Provides: htop-any
+Source: feeds/packages/admin/htop
+License: GPL-2.0-or-later
+Section: admin
+URL: https://hisham.hm/htop/
+CPE-ID: cpe:/a:htop:htop
+Maintainer: Etienne CHAMPETIER <champetier.etienne@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 295286
+Description: Htop is an ncursed-based process viewer similar to top, but it allows to scroll the list vertically and horizontally to see all processes and their full command lines.
+
+Package: i2c-tools
+Version: 4.4-r2
+Depends: libc, libi2c
+Provides: i2c-tools-any
+Source: feeds/packages/utils/i2c-tools
+License: GPL-2.0-or-later LGPL-2.1-or-later
+Section: utils
+URL: https://i2c.wiki.kernel.org/index.php/I2C_Tools
+CPE-ID: cpe:/a:i2c-tools_project:i2c-tools
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 81813
+Description: This package contains an heterogeneous set of I2C tools for Linux. These tools were originally part of the lm-sensors package.
+
+Package: libattr
+Version: 2.5.2-r3
+Depends: libc
+Provides: libattr-any
+Source: feeds/packages/utils/attr
+License: LGPL-2.1-or-later
+Section: libs
+URL: http://savannah.nongnu.org/projects/attr
+CPE-ID: cpe:/a:attr_project:attr
+Maintainer: Maxim Storchak <m.storchak@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 17154
+Description: Extended attributes support This package provides libattr
+
+Package: libcurl4
+Version: 8.23.0-r1
+Depends: ca-bundle, libc, libnghttp2-14, libopenssl3, libpthread, zlib
+Provides: libcurl, libcurl-any
+Source: feeds/packages/net/curl
+License: MIT
+Section: libs
+URL: https://curl.se/
+ABIVersion: 4
+CPE-ID: cpe:/a:haxx:libcurl
+Architecture: aarch64_cortex-a53
+Installed-Size: 604187
+Description: A client-side URL transfer library
+
+Package: libi2c
+Version: 4.4-r2
+Depends: libc
+Provides: libi2c-any
+Source: feeds/packages/utils/i2c-tools
+License: GPL-2.0-or-later LGPL-2.1-or-later
+Section: libs
+URL: https://i2c.wiki.kernel.org/index.php/I2C_Tools
+CPE-ID: cpe:/a:i2c-tools_project:i2c-tools
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 8259
+Description: This package contains i2c functionality needed by i2c-tools.
+
+Package: liblzo2
+Version: 2.10-r5
+Depends: libc
+Provides: liblzo, liblzo-any
+Source: feeds/packages/libs/lzo
+License: GPL-2.0-or-later
+Section: libs
+URL: http://www.oberhumer.com/opensource/lzo/
+ABIVersion: 2
+CPE-ID: cpe:/a:oberhumer:lzo
+Architecture: aarch64_cortex-a53
+Installed-Size: 106547
+Description: LZO is a data compression library which is suitable for data de-/compression in real-time. This means it favours speed over compression ratio.
+
+Package: libminiupnpc
+Version: 2.2.8-r1
+Depends: libc
+Provides: libminiupnpc-any
+Source: feeds/packages/net/miniupnpc
+License: BSD-3-Clause
+Section: libs
+URL: https://miniupnp.tuxfamily.org
+CPE-ID: cpe:/a:miniupnp_project:miniupnpc
+Architecture: aarch64_cortex-a53
+Installed-Size: 49213
+Description: Lightweight UPnP library
+
+Package: libnatpmp1
+Version: 20230423-r2
+Depends: libc
+Provides: libnatpmp, libnatpmp-any
+Source: feeds/packages/libs/libnatpmp
+License: BSD-3-Clause
+Section: libs
+URL: https://miniupnp.tuxfamily.org/libnatpmp.html
+ABIVersion: 1
+Architecture: aarch64_cortex-a53
+Installed-Size: 8249
+Description: libnatpmp is an attempt to make a portable and fully compliant implementation of the protocol for the client side. It is based on non blocking sockets and all calls of the API are asynchronous. It is therefore very easy to integrate the NAT-PMP code to any event driven code. This package contains the shared library.
+
+Package: libnghttp2-14
+Version: 1.70.0-r1
+Depends: libc
+Provides: libnghttp2, libnghttp2-any
+Source: feeds/packages/libs/nghttp2
+License: MIT
+Section: libs
+ABIVersion: -14
+CPE-ID: cpe:/a:nghttp2:nghttp2
+Maintainer: Hans Dedecker <dedeckeh@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 159876
+Description: HTTP/2 C Library
+
+Package: libparted
+Version: 3.6-r2
+Depends: libblkid1, libc, libuuid1
+Provides: libparted-any
+Source: feeds/packages/utils/parted
+License: GPL-3.0-or-later
+Section: libs
+CPE-ID: cpe:/a:parted_project:parted
+Maintainer: Oskari Rauta <oskari.rauta@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 432480
+Description: GNU Parted shared library
+
+Package: libuv1
+Version: 1.48.0-r1
+Depends: libc, libpthread, librt
+Provides: libuv, libuv-any
+Source: feeds/packages/libs/libuv
+License: MIT
+Section: libs
+URL: https://libuv.org/
+ABIVersion: 1
+CPE-ID: cpe:/a:libuv:libuv
+Maintainer: Marko Ratkaj <markoratkaj@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 172158
+Description: libuv is a multi-platform support library with a focus on asynchronous I/O. It was primarily developed for use by Node.js, but it's also used by Luvit, Julia, pyuv, and others.
+
+Package: libwebsockets-full
+Version: 4.4.1-r1
+Depends: libc, libcap, libopenssl3, libubox20260213, libuv1, zlib
+Provides: libwebsockets=4.4.1-r1, libwebsockets-full-any, libwebsockets-openssl=4.4.1-r1
+Source: feeds/packages/libs/libwebsockets
+License: MIT
+Section: libs
+URL: https://libwebsockets.org
+Maintainer: Karl Palsson <karlp@etactica.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 572829
+Description: libwebsockets (Full - OpenSSL, libuv, plugins, CGI)
+
+Package: mdio-tools
+Version: 1.3.1-r3
+Depends: kmod-mdio-netlink, libc, libmnl0
+Provides: mdio-tools-any
+Source: feeds/packages/net/mdio-tools
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/wkz/mdio-tools.git
+Maintainer: Damien Mascord <tusker@tusker.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 66106
+Description: mdio-tools Linux MDIO register access
+
+Package: openlist
+Version: 4.2.7-r1
+Depends: ca-bundle, libc
+Provides: alist=4.2.7-r1, openlist-any
+Source: feeds/packages/net/openlist
+License: AGPL-3.0-only
+Section: net
+URL: https://docs.oplist.org
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 139256745
+Description: A file list program that supports multiple storage, and supports web browsing and webdav, powered by gin and Solidjs, fork of AList.
+
+Package: openssh-sftp-server
+Version: 10.6_p2-r1
+Depends: libc
+Provides: openssh-sftp-server-any
+Source: feeds/packages/net/openssh
+License: BSD-2-Clause BSD-3-Clause ISC
+Section: net
+URL: https://www.openssh.com/
+CPE-ID: cpe:/a:openbsd:openssh
+Maintainer: John Audia <therealgraysky@proton.me>
+Architecture: aarch64_cortex-a53
+Installed-Size: 143495
+Description: OpenSSH SFTP server.
+
+Package: parted
+Version: 3.6-r2
+Depends: libc, libncurses6, libparted, libreadline8
+Provides: parted-any
+Source: feeds/packages/utils/parted
+License: GPL-3.0-or-later
+Section: utils
+CPE-ID: cpe:/a:parted_project:parted
+Maintainer: Oskari Rauta <oskari.rauta@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 73747
+Description: GNU Parted manipulates partition tables. This is useful for creating space for new operating systems, reorganizing disk usage, copying data on hard disks and disk imaging.
+
+Package: smartmontools
+Version: 7.5-r1
+Depends: libc, libstdcpp6
+Provides: smartmontools-any
+Source: feeds/packages/utils/smartmontools
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.smartmontools.org/
+CPE-ID: cpe:/a:smartmontools:smartmontools
+Maintainer: Maxim Storchak <m.storchak@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 582742
+Description: smartmontools contains utility programs (smartctl) to control/monitor storage systems using the Self-Monitoring, Analysis and Reporting Technology System (S.M.A.R.T.) built into most modern ATA and SCSI disks. It is derived from smartsuite.
+
+Package: tailscale
+Version: 1.104.1-r1
+Depends: ca-bundle, kmod-tun, libc
+Provides: tailscale-any, tailscaled=1.104.1-r1
+Source: feeds/packages/net/tailscale
+License: BSD-3-Clause
+Section: net
+URL: https://tailscale.com
+CPE-ID: cpe:/a:tailscale:tailscale
+Maintainer: Zephyr Lykos <self@mochaa.ws>, Sandro Jäckel <sandro.jaeckel@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 28087508
+Description: It creates a secure network between your servers, computers, and cloud instances. Even when separated by firewalls or subnets.
+
+Package: ttyd
+Version: 1.7.7-r1
+Depends: libc, libcap, libjson-c5, libopenssl3, libuv1, libwebsockets-full, zlib
+Provides: ttyd-any
+Source: feeds/packages/utils/ttyd
+License: MIT
+Section: utils
+URL: https://github.com/tsl0922/ttyd
+CPE-ID: cpe:/a:ttyd_project:ttyd
+Maintainer: Shuanglei Tao <tsl0922@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 620632
+Description: ttyd is a command-line tool for sharing terminal over the web.
+
+Package: vlmcsd
+Version: 2020.03.30~e5990804-r8
+Depends: libc, libpthread
+Provides: vlmcsd-any
+Source: feeds/packages/net/vlmcsd
+License: MIT
+Section: net
+URL: https://github.com/Wind4/vlmcsd
+Maintainer: fuyumi <280604399@qq.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 48640
+Description: KMS Emulator in C (currently runs on Linux including Android, FreeBSD, Solaris, Minix, Mac OS, iOS, Windows with or without Cygwin)
+
+Package: yq
+Version: 4.54.1-r1
+Depends: libc
+Provides: yq-any
+Source: feeds/packages/utils/yq
+License: MIT
+Section: utils
+URL: https://mikefarah.gitbook.io/yq/
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12807860
+Description: The aim of the project is to be the jq or sed of yaml files.
+
+Package: zerotier
+Version: 1.16.2-r1
+Depends: ip, kmod-tun, libatomic1, libc, libminiupnpc, libnatpmp1, libpthread, libstdcpp6
+Provides: zerotier-any
+Source: feeds/packages/net/zerotier
+License: MPL-2.0
+Section: net
+URL: https://www.zerotier.com
+CPE-ID: cpe:/a:zerotier:zerotierone
+Maintainer: Moritz Warning <moritzwarning@web.de>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1031983
+Description: ZeroTier creates a global provider-independent virtual private cloud network.
+

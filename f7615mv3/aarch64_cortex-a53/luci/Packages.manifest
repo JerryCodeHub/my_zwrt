@@ -1,0 +1,614 @@
+Package: liblucihttp-lua
+Version: 2023.03.15~9b5b683f-r1
+Depends: libc, liblua5.1.5, liblucihttp0
+Provides: liblucihttp-lua-any
+Source: feeds/luci/contrib/package/lucihttp
+License: ISC
+Section: libs
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12315
+Description: Lua binding for the LuCI HTTP utility library
+
+Package: liblucihttp-ucode
+Version: 2023.03.15~9b5b683f-r1
+Depends: libc, liblucihttp0, libucode20230711
+Provides: liblucihttp-ucode-any
+Source: feeds/luci/contrib/package/lucihttp
+License: ISC
+Section: libs
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12317
+Description: ucode binding for the LuCI HTTP utility library
+
+Package: liblucihttp0
+Version: 2023.03.15~9b5b683f-r1
+Depends: libc
+Provides: liblucihttp, liblucihttp-any
+Source: feeds/luci/contrib/package/lucihttp
+License: ISC
+Section: libs
+ABIVersion: 0
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 16440
+Description: LuCI HTTP utility library
+
+Package: luci
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-package-manager, luci-light
+Provides: luci-any
+Source: feeds/luci/collections/luci
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 1
+Description: Standard OpenWrt set including package management and attended sysupgrades support
+
+Package: luci-app-cifs-mount
+Version: 26.365.06873~3726c9b
+Depends: kmod-fs-cifs, libc
+Provides: luci-app-cifs=26.365.06873~3726c9b, luci-app-cifs-mount-any
+Source: feeds/luci/applications/luci-app-cifs-mount
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 5934
+Description: LuCI for SMB/CIFS Mount
+
+Package: luci-app-cpufreq
+Version: 26.365.06873~3726c9b
+Depends: cpufreq, libc
+Provides: luci-app-cpufreq-any
+Source: feeds/luci/applications/luci-app-cpufreq
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 2872
+Description: LuCI for CPU Freq Setting
+
+Package: luci-app-diskman
+Version: 0.2.13-r2
+Depends: blkid, btrfs-progs, dosfstools, e2fsprogs, exfat-fsck, exfat-mkfs, kmod-fs-exfat, kmod-fs-msdos, kmod-fs-ntfs3, kmod-nls-cp932, kmod-nls-cp936, kmod-nls-cp950, libc, lsblk, luci-compat, luci-lua-runtime, parted, smartmontools
+Provides: luci-app-diskman-any
+Source: feeds/luci/applications/luci-app-diskman
+License: AGPL-3.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 90456
+Description: Disk Manager interface for LuCI
+
+Package: luci-app-firewall
+Version: 26.365.06873~3726c9b
+Depends: kmod-tcp-bbr, libc, luci-base, uci-firewall
+Provides: luci-app-firewall-any
+Source: feeds/luci/applications/luci-app-firewall
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 78872
+Description: Firewall and port forwarding application
+
+Package: luci-app-frpc
+Version: 26.365.06873~3726c9b
+Depends: frpc, libc, luci-base
+Provides: luci-app-frpc-any
+Source: feeds/luci/applications/luci-app-frpc
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 12078
+Description: LuCI Support for frp client
+
+Package: luci-app-openlist
+Version: 26.365.06873~3726c9b
+Depends: libc, openlist
+Provides: luci-app-alist=26.365.06873~3726c9b, luci-app-openlist-any
+Source: feeds/luci/applications/luci-app-openlist
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 5878
+Description: LuCI app for OpenList
+
+Package: luci-app-package-manager
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-base
+Provides: luci-app-opkg=26.365.06873~3726c9b, luci-app-package-manager-any
+Source: feeds/luci/applications/luci-app-package-manager
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 34618
+Description: Package management application
+
+Package: luci-app-tailscale-community
+Version: 26.365.06873~3726c9b
+Depends: ip, libc, luci-base, tailscale
+Provides: luci-app-tailscale-community-any
+Source: feeds/luci/applications/luci-app-tailscale-community
+Section: luci
+URL: https://github.com/tokisaki-galaxy/luci-app-tailscale-community
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 32195
+Description: LuCI support for Tailscale
+
+Package: luci-app-ttyd
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-base, ttyd
+Provides: luci-app-ttyd-any
+Source: feeds/luci/applications/luci-app-ttyd
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 4714
+Description: ttyd - Command-line tool for sharing terminal over the web
+
+Package: luci-app-vlmcsd
+Version: 26.365.06873~3726c9b
+Depends: libc, vlmcsd
+Provides: luci-app-vlmcsd-any
+Source: feeds/luci/applications/luci-app-vlmcsd
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 2468
+Description: LuCI support for Vlmcsd KMS Server
+
+Package: luci-app-zerotier
+Version: 26.365.06873~3726c9b
+Depends: libc, zerotier
+Provides: luci-app-zerotier-any
+Source: feeds/luci/applications/luci-app-zerotier
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 8606
+Description: LuCI for Zerotier
+
+Package: luci-base
+Version: 26.365.06873~3726c9b
+Depends: cgi-io, libc, liblucihttp-ucode, rpcd, rpcd-mod-file, rpcd-mod-luci, rpcd-mod-ucode, ucode, ucode-mod-fs, ucode-mod-html, ucode-mod-log, ucode-mod-math, ucode-mod-ubus, ucode-mod-uci
+Provides: luci-base-any
+Source: feeds/luci/modules/luci-base
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: aarch64_cortex-a53
+Installed-Size: 753464
+Description: LuCI core runtime
+
+Package: luci-compat
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-lua-runtime
+Provides: luci-compat-any
+Source: feeds/luci/modules/luci-compat
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 179967
+Description: LuCI compatibility libraries
+
+Package: luci-i18n-argon-config-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-theme-argon
+Provides: luci-i18n-argon-config-zh-cn-any
+Source: feeds/luci/themes/luci-theme-argon
+License: Apache-2.0 MIT
+Section: luci
+Architecture: all
+Installed-Size: 4511
+Description: Translation for luci-theme-argon - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-base-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-base
+Provides: luci-i18n-base-zh-cn-any
+Source: feeds/luci/modules/luci-base
+License: Apache-2.0
+Section: luci
+Architecture: all
+Installed-Size: 147639
+Description: Translation for luci-base - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-cifs-mount-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-cifs-mount
+Provides: luci-i18n-cifs-mount-zh-cn-any
+Source: feeds/luci/applications/luci-app-cifs-mount
+Section: luci
+Architecture: all
+Installed-Size: 779
+Description: Translation for luci-app-cifs-mount - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-cpufreq-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-cpufreq
+Provides: luci-i18n-cpufreq-zh-cn-any
+Source: feeds/luci/applications/luci-app-cpufreq
+Section: luci
+Architecture: all
+Installed-Size: 1025
+Description: Translation for luci-app-cpufreq - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-diskman-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-diskman
+Provides: luci-i18n-diskman-zh-cn-any
+Source: feeds/luci/applications/luci-app-diskman
+License: AGPL-3.0
+Section: luci
+Maintainer: lisaac <lisaac.cn@gmail.com>
+Architecture: all
+Installed-Size: 2713
+Description: Translation for luci-app-diskman - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-firewall-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-firewall
+Provides: luci-i18n-firewall-zh-cn-any
+Source: feeds/luci/applications/luci-app-firewall
+License: Apache-2.0
+Section: luci
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: all
+Installed-Size: 19451
+Description: Translation for luci-app-firewall - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-frpc-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-frpc
+Provides: luci-i18n-frpc-zh-cn-any
+Source: feeds/luci/applications/luci-app-frpc
+License: Apache-2.0
+Section: luci
+Architecture: all
+Installed-Size: 5987
+Description: Translation for luci-app-frpc - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-openlist-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-openlist
+Provides: luci-i18n-openlist-zh-cn-any
+Source: feeds/luci/applications/luci-app-openlist
+License: Apache-2.0
+Section: luci
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: all
+Installed-Size: 1599
+Description: Translation for luci-app-openlist - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-package-manager-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-package-manager
+Provides: luci-i18n-package-manager-zh-cn-any
+Source: feeds/luci/applications/luci-app-package-manager
+License: Apache-2.0
+Section: luci
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: all
+Installed-Size: 4045
+Description: Translation for luci-app-package-manager - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-tailscale-community-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-tailscale-community
+Provides: luci-i18n-tailscale-community-zh-cn-any
+Source: feeds/luci/applications/luci-app-tailscale-community
+Section: luci
+Maintainer: Tokisaki-Galaxy <moebest@outlook.jp>
+Architecture: all
+Installed-Size: 5779
+Description: Translation for luci-app-tailscale-community - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-ttyd-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-ttyd
+Provides: luci-i18n-ttyd-zh-cn-any
+Source: feeds/luci/applications/luci-app-ttyd
+License: Apache-2.0
+Section: luci
+Maintainer: Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 2611
+Description: Translation for luci-app-ttyd - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-vlmcsd-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-vlmcsd
+Provides: luci-i18n-vlmcsd-zh-cn-any
+Source: feeds/luci/applications/luci-app-vlmcsd
+Section: luci
+Architecture: all
+Installed-Size: 719
+Description: Translation for luci-app-vlmcsd - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-zerotier-zh-cn
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-zerotier
+Provides: luci-i18n-zerotier-zh-cn-any
+Source: feeds/luci/applications/luci-app-zerotier
+Section: luci
+Architecture: all
+Installed-Size: 2527
+Description: Translation for luci-app-zerotier - 简体中文 (Simplified Chinese)
+
+Package: luci-lib-base
+Version: 26.365.06873~3726c9b
+Depends: libc, liblucihttp-lua, lua, luci-lib-ip, luci-lib-jsonc, luci-lib-nixio
+Provides: luci-lib-base-any
+Source: feeds/luci/libs/luci-lib-base
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 30147
+Description: basic libraries for luci
+
+Package: luci-lib-ip
+Version: 26.365.06873~3726c9b
+Depends: libc, liblua5.1.5, libnl-tiny1
+Provides: luci-lib-ip-any
+Source: feeds/luci/libs/luci-lib-ip
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: aarch64_cortex-a53
+Installed-Size: 28698
+Description: Lua library for IP calculation and routing information
+
+Package: luci-lib-jsonc
+Version: 26.365.06873~3726c9b
+Depends: libc, libjson-c5, liblua5.1.5
+Provides: luci-lib-jsonc-any
+Source: feeds/luci/libs/luci-lib-jsonc
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: aarch64_cortex-a53
+Installed-Size: 12317
+Description: Lua binding for JSON-C
+
+Package: luci-lib-nixio
+Version: 26.365.06873~3726c9b
+Depends: libc, liblua5.1.5
+Provides: luci-lib-nixio-any
+Source: feeds/luci/libs/luci-lib-nixio
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: aarch64_cortex-a53
+Installed-Size: 92135
+Description: NIXIO POSIX library
+
+Package: luci-lib-uqr
+Version: 26.365.06873~3726c9b
+Depends: libc
+Provides: luci-lib-uqr-any
+Source: feeds/luci/libs/luci-lib-uqr
+License: MIT
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 12736
+Description: µQR - micro QR: SVG QRcode generator JS library
+
+Package: luci-light
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-app-firewall, luci-mod-admin-full, luci-proto-ipv6, luci-proto-ppp, luci-theme-bootstrap, rpcd-mod-rrdns, uhttpd, uhttpd-mod-ubus, uhttpd-mod-ucode
+Provides: luci-light-any
+Source: feeds/luci/collections/luci-light
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 1
+Description: Light OpenWrt set including admin support and the default Bootstrap theme
+
+Package: luci-lua-runtime
+Version: 26.365.06873~3726c9b
+Depends: libc, liblucihttp-lua, libubus-lua, lua, luci-base, luci-lib-base, luci-lib-ip, luci-lib-jsonc, luci-lib-nixio, ucode-mod-lua
+Provides: luci-lua-runtime-any
+Source: feeds/luci/modules/luci-lua-runtime
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: aarch64_cortex-a53
+Installed-Size: 90878
+Description: LuCI Lua runtime libraries
+
+Package: luci-mod-admin-full
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-base, luci-mod-network, luci-mod-status, luci-mod-system
+Provides: luci-mod-admin-full-any
+Source: feeds/luci/modules/luci-mod-admin-full
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 1
+Description: LuCI Administration - full-featured for full control
+
+Package: luci-mod-network
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-base, luci-lib-uqr, rpcd-mod-iwinfo
+Provides: luci-mod-network-any
+Source: feeds/luci/modules/luci-mod-network
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 283224
+Description: LuCI Network Administration
+
+Package: luci-mod-status
+Version: 26.365.06873~3726c9b
+Depends: libc, libiwinfo20230701, luci-base, rpcd-mod-iwinfo, rpcd-mod-luci, rpcd-mod-ucode, ucode, ucode-mod-fs
+Provides: luci-mod-status-any
+Source: feeds/luci/modules/luci-mod-status
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: aarch64_cortex-a53
+Installed-Size: 429189
+Description: LuCI Status Pages
+
+Package: luci-mod-system
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-base
+Provides: luci-mod-system-any
+Source: feeds/luci/modules/luci-mod-system
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 79355
+Description: LuCI Administration - Global System Settings
+
+Package: luci-proto-gre
+Version: 26.365.06873~3726c9b
+Depends: gre, libc
+Provides: luci-proto-gre-any
+Source: feeds/luci/protocols/luci-proto-gre
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 14639
+Description: Support for GRE tunnels (RFC2784)
+
+Package: luci-proto-ipv6
+Version: 26.365.06873~3726c9b
+Depends: libc
+Provides: luci-proto-ipv6-any
+Source: feeds/luci/protocols/luci-proto-ipv6
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 15288
+Description: Support for DHCPv6/6in4/6to4/6rd/DS-Lite/IPIP6
+
+Package: luci-proto-ppp
+Version: 26.365.06873~3726c9b
+Depends: libc
+Provides: luci-proto-ppp-any
+Source: feeds/luci/protocols/luci-proto-ppp
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 15991
+Description: Support for PPP/PPPoE/PPPoA/PPtP
+
+Package: luci-theme-argon
+Version: 3.1.4-r20261113
+Depends: jsonfilter, libc, ucode-mod-math, wget-any
+Provides: luci-app-argon-config=3.1.4-r20261113, luci-theme-argon-any
+Source: feeds/luci/themes/luci-theme-argon
+License: Apache-2.0 MIT
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 636154
+Description: Argon Theme
+
+Package: luci-theme-bootstrap
+Version: 26.365.06873~3726c9b
+Depends: libc, luci-base
+Provides: luci-theme-bootstrap-any
+Source: feeds/luci/themes/luci-theme-bootstrap
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 64233
+Description: Bootstrap Theme (default)
+
+Package: rpcd-mod-luci
+Version: 20240305-r3
+Depends: libc, libnl-tiny1, libubox20260213, libubus20251202, rpcd
+Provides: rpcd-mod-luci-any
+Source: feeds/luci/libs/rpcd-mod-luci
+License: Apache-2.0
+Section: libs
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 41391
+Description: Provides LuCI backend ubus RPC operations.
+
+Package: rpcd-mod-rrdns
+Version: 20170710
+Depends: libc, libubox20260213, libubus20251202, rpcd
+Provides: rpcd-mod-rrdns-any
+Source: feeds/luci/libs/rpcd-mod-rrdns
+License: Apache-2.0
+Section: libs
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12489
+Description: Provides rapid mass reverse DNS lookup functionality.
+
+Package: ucode-mod-html
+Version: 1
+Depends: libc, libucode20230711
+Provides: ucode-mod-html-any
+Source: feeds/luci/contrib/package/ucode-mod-html
+License: ISC
+Section: utils
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 61465
+Description: ucode HTML utility library
+
+Package: ucode-mod-lua
+Version: 1
+Depends: libc, liblua5.1.5, libucode20230711
+Provides: ucode-mod-lua-any
+Source: feeds/luci/contrib/package/ucode-mod-lua
+License: ISC
+Section: utils
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 24600
+Description: ucode to Lua bridge library
+

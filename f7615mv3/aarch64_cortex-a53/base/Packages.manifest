@@ -1,0 +1,1778 @@
+Package: 6in4
+Version: 29
+Depends: kmod-sit, libc, resolveip, uclient-fetch
+Provides: 6in4-any
+Source: feeds/base/network/ipv6/6in4
+License: GPL-2.0
+Section: net
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: all
+Installed-Size: 4449
+Description: Provides support for 6in4 tunnels in /etc/config/network. Refer to http://wiki.openwrt.org/doc/uci/network for configuration details.
+
+Package: 6rd
+Version: 13
+Depends: kmod-sit, libc
+Provides: 6rd-any
+Source: feeds/base/network/ipv6/6rd
+License: GPL-2.0
+Section: net
+Maintainer: Steven Barth <cyrus@openwrt.org>
+Architecture: all
+Installed-Size: 10905
+Description: Provides support for 6rd tunnels in /etc/config/network. Refer to http://wiki.openwrt.org/doc/uci/network for configuration details.
+
+Package: adb
+Version: 5.0.2~6fe92d1a-r3
+Depends: libc, libopenssl3, libpthread, zlib
+Provides: adb-any
+Source: feeds/base/utils/adb
+Section: utils
+URL: http://tools.android.com/
+CPE-ID: cpe:/a:google:android_debug_bridge
+Maintainer: Henryk Heisig <hyniu@o2.pl>
+Architecture: aarch64_cortex-a53
+Installed-Size: 144528
+Description: Android Debug Bridge (adb) is a versatile command line tool that lets you communicate with an emulator instance or connected Android-powered device.
+
+Package: apk-openssl
+Version: 3.0.5-r3
+Depends: libc, libopenssl3, wget-any, zlib
+Provides: apk=3.0.5-r3, apk-openssl-any
+Source: feeds/base/system/apk
+License: GPL-2.0-only
+Section: base
+URL: https://gitlab.alpinelinux.org/alpine/apk-tools.git
+Maintainer: Paul Spooren <mail@aparcar.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 235831
+Description: apk package manager (openssl)
+
+Package: blkid
+Version: 2.41.5-r1
+Depends: libblkid1, libc, libuuid1
+Provides: blkid-any
+Source: feeds/base/utils/util-linux
+License: LGPL-2.1-or-later
+Section: utils
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_cortex-a53
+Installed-Size: 127036
+Description: The blkid program is the command-line interface to working with the libblkid library.
+
+Package: busybox
+Version: 1.37.0-r8
+Depends: libc
+Provides: busybox-any
+Source: feeds/base/utils/busybox
+License: GPL-2.0
+Section: base
+URL: http://busybox.net/
+CPE-ID: cpe:/a:busybox:busybox
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 428626
+Description: The Swiss Army Knife of embedded Linux. It slices, it dices, it makes Julian Fries.
+
+Package: ca-bundle
+Version: 20261130-r1
+Depends: libc
+Provides: ca-bundle-any, ca-certificates-any, ca-certs
+Source: feeds/base/system/ca-certificates
+License: GPL-2.0-or-later MPL-2.0
+Section: base
+Architecture: all
+Installed-Size: 178726
+Description: System CA certificates as a bundle
+
+Package: cpufreq
+Version: 2
+Depends: libc
+Provides: cpufreq-any
+Source: feeds/base/emortal/cpufreq
+Section: opt
+Architecture: all
+Installed-Size: 6116
+Description: CPU Frequency Scaling adjustment tool
+
+Package: default-settings
+Version: 30
+Depends: libc, luci
+Provides: default-settings-any
+Source: feeds/base/emortal/default-settings
+License: GPL-2.0-only
+Section: luci
+Architecture: all
+Installed-Size: 839
+Description: LuCI support for Default Settings
+
+Package: default-settings-chn
+Version: 30
+Depends: default-settings, libc, luci-i18n-base-zh-cn
+Provides: default-settings-chn-any
+Source: feeds/base/emortal/default-settings
+License: GPL-2.0-only
+Section: luci
+Architecture: all
+Installed-Size: 1425
+Description: LuCI support for Default Settings (Optimize for CHN users)
+
+Package: dnsmasq-full
+Version: 2.93-r8
+Depends: libc, libnetfilter-conntrack3, libnettle8, libubus20251202, nftables-json
+Provides: dnsmasq=2.93-r8, dnsmasq-full-any
+Source: feeds/base/network/services/dnsmasq
+License: GPL-2.0
+Section: net
+URL: http://www.thekelleys.org.uk/dnsmasq/
+CPE-ID: cpe:/a:thekelleys:dnsmasq
+Architecture: aarch64_cortex-a53
+Installed-Size: 429410
+Description: It is intended to provide coupled DNS and DHCP service to a LAN. This is a fully configurable variant with DHCPv4, DHCPv6, DNSSEC, Authoritative DNS and nftset, Conntrack support & NO_ID enabled by default.
+
+Package: ds-lite
+Version: 9
+Depends: kmod-ip6-tunnel, libc, resolveip
+Provides: ds-lite-any
+Source: feeds/base/network/ipv6/ds-lite
+License: GPL-2.0
+Section: net
+Maintainer: Steven Barth <steven@midlink.org>
+Architecture: all
+Installed-Size: 3107
+Description: Provides support for IPv4 over IPv6 (RFC2473 and DS-Lite) in /etc/config/network. Refer to http://wiki.openwrt.org/doc/uci/network for configuration details.
+
+Package: e2fsprogs
+Version: 1.47.3-r1
+Depends: libc, libe2p2, libext2fs2, libuuid1
+Provides: e2fsprogs-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: utils
+URL: http://e2fsprogs.sourceforge.net/
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_cortex-a53
+Installed-Size: 417112
+Description: This package contains essential ext2 filesystem utilities which consists of e2fsck, mke2fs and most of the other core ext2 filesystem utilities.
+
+Package: ethtool
+Version: 6.15-r1
+Depends: libc
+Provides: ethtool-any
+Source: feeds/base/network/utils/ethtool
+License: GPL-2.0
+Section: net
+URL: http://www.kernel.org/pub/software/network/ethtool/
+CPE-ID: cpe:/a:kernel:ethtool
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 98629
+Description: ethtool is a small utility for examining and tuning your ethernet-based network interface
+
+Package: firewall4
+Version: 2025.03.17~b6e51575-r7
+Depends: kmod-nft-core, kmod-nft-fib, kmod-nft-fullcone, kmod-nft-nat, kmod-nft-offload, libc, nftables-json, ucode>=2022.03.22, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
+Provides: firewall4-any, uci-firewall=2025.03.17~b6e51575-r7
+Source: feeds/base/network/config/firewall4
+License: ISC
+Section: net
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 137810
+Description: This package provides an nftables-based implementation of the UCI firewall sharing the same configuration format.
+
+Package: getopt
+Version: 2.41.5-r1
+Depends: libc, librt
+Provides: getopt-any
+Source: feeds/base/utils/util-linux
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_cortex-a53
+Installed-Size: 24601
+Description: getopt is used to break up (parse) options in command lines for easy parsing by shell procedures, and to check for legal options
+
+Package: getrandom
+Version: 2025.10.30~6f78fa49-r1
+Depends: libc
+Provides: getrandom-any
+Source: feeds/base/system/ubox
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 4078
+Description: OpenWrt getrandom system helper
+
+Package: gre
+Version: 13
+Depends: kmod-gre, kmod-gre6, libc, resolveip
+Provides: gre-any, grev4=13, grev6=13
+Source: feeds/base/network/config/gre
+License: GPL-2.0
+Section: net
+Maintainer: Hans Dedecker <dedeckeh@gmail.com>
+Architecture: all
+Installed-Size: 6124
+Description: Generic Routing Encapsulation config support (IPv4 and IPv6) in /etc/config/network.
+
+Package: hostapd-common
+Version: 2025.08.26~ca266cc2-r14
+Depends: libc
+Provides: hostapd-common-any
+Source: feeds/base/network/services/hostapd
+License: BSD-3-Clause
+Section: net
+CPE-ID: cpe:/a:w1.fi:hostapd
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 2272
+Description: hostapd/wpa_supplicant common support files
+
+Package: ip-bridge
+Version: 6.18.0-r2
+Depends: libc, libnl-tiny1
+Provides: ip-bridge-any
+Source: feeds/base/network/utils/iproute2
+License: GPL-2.0
+Section: net
+URL: http://www.linuxfoundation.org/collaborate/workgroups/networking/iproute2
+CPE-ID: cpe:/a:iproute2_project:iproute2
+Maintainer: Russell Senior <russell@personaltelco.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 92260
+Description: Bridge configuration utility from iproute2
+
+Package: ip-full
+Version: 6.18.0-r2
+Depends: libbpf1, libc, libnl-tiny1
+Provides: ip=6.18.0-r2, ip-full-any
+Source: feeds/base/network/utils/iproute2
+License: GPL-2.0
+Section: net
+URL: http://www.linuxfoundation.org/collaborate/workgroups/networking/iproute2
+CPE-ID: cpe:/a:iproute2_project:iproute2
+Maintainer: Russell Senior <russell@personaltelco.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 527577
+Description: Routing control utility (full)
+
+Package: iw
+Version: 6.17-r1
+Depends: libc, libnl-tiny1
+Provides: iw-any
+Source: feeds/base/network/utils/iw
+License: GPL-2.0
+Section: net
+URL: http://wireless.kernel.org/en/users/Documentation/iw
+CPE-ID: cpe:/a:kernel:iw
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 135984
+Description: cfg80211 interface configuration utility
+
+Package: jansson4
+Version: 2.14.1-r1
+Depends: libc
+Provides: jansson, jansson-any
+Source: feeds/base/libs/jansson
+License: MIT
+Section: libs
+URL: http://www.digip.org/jansson/
+ABIVersion: 4
+CPE-ID: cpe:/a:jansson_project:jansson
+Architecture: aarch64_cortex-a53
+Installed-Size: 90250
+Description: Jansson is a C library for encoding, decoding and manipulating JSON data
+
+Package: jshn
+Version: 2026.11.02~ff13b89e-r1
+Depends: libblobmsg-json20260213, libc, libjson-c5, libubox20260213
+Provides: jshn-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: utils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 19909
+Description: Library for parsing and generating JSON from shell scripts
+
+Package: jsonfilter
+Version: 2026.03.16~b9034210-r1
+Depends: libc, libjson-c5, libubox20260213
+Provides: jsonfilter-any
+Source: feeds/base/utils/jsonfilter
+License: ISC
+Section: base
+URL: https://git.openwrt.org/project/jsonpath.git
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 24799
+Description: OpenWrt JSON filter utility
+
+Package: libblkid1
+Version: 2.41.5-r1
+Depends: libc, libuuid1
+Provides: libblkid, libblkid-any
+Source: feeds/base/utils/util-linux
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_cortex-a53
+Installed-Size: 287659
+Description: The libblkid library is used to identify block devices (disks) as to their content (e.g. filesystem type, partitions) as well as extracting additional information such as filesystem labels/volume names, partitions, unique identifiers/serial numbers...
+
+Package: libblobmsg-json20260213
+Version: 2026.11.02~ff13b89e-r1
+Depends: libc, libjson-c5, libubox20260213
+Provides: libblobmsg-json, libblobmsg-json-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: libs
+ABIVersion: 20260213
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12323
+Description: blobmsg <-> json conversion library
+
+Package: libbpf1
+Version: 1.6.2-r1
+Depends: libc, libelf1
+Provides: libbpf, libbpf-any
+Source: feeds/base/libs/libbpf
+License: LGPL-2.1 OR BSD-2-Clause
+Section: libs
+URL: http://www.kernel.org
+ABIVersion: 1
+CPE-ID: cpe:/a:libbpf_project:libbpf
+Maintainer: Tony Ambardar <itugrok@yahoo.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 368769
+Description: libbpf is a library for loading eBPF programs and reading and manipulating eBPF objects from user-space.
+
+Package: libcap
+Version: 2.69-r1
+Depends: libc
+Provides: libcap-any
+Source: feeds/base/libs/libcap
+License: GPL-2.0-only
+Section: libs
+URL: https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/
+CPE-ID: cpe:/a:libcap_project:libcap
+Maintainer: Paul Wassi <p.wassi@gmx.at>
+Architecture: aarch64_cortex-a53
+Installed-Size: 36970
+Description: Linux capabilities library library
+
+Package: libcomerr0
+Version: 1.47.3-r1
+Depends: libc, libuuid1
+Provides: libcomerr, libcomerr-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: http://e2fsprogs.sourceforge.net/
+ABIVersion: 0
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_cortex-a53
+Installed-Size: 12350
+Description: This package contains libcom_err, the common error description library bundled with e2fsprogs.
+
+Package: libe2p2
+Version: 1.47.3-r1
+Depends: libc, libuuid1
+Provides: libe2p, libe2p-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: http://e2fsprogs.sourceforge.net/
+ABIVersion: 2
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_cortex-a53
+Installed-Size: 30518
+Description: This package contains libe2p, ext2fs userspace programs utility library bundled with e2fsprogs.
+
+Package: libelf1
+Version: 0.192-r1
+Depends: libc, zlib
+Provides: libelf, libelf-any
+Source: feeds/base/libs/elfutils
+License: GPL-2.0-or-later OR LGPL-3.0-or-later
+Section: libs
+URL: https://fedorahosted.org/elfutils/
+ABIVersion: 1
+CPE-ID: cpe:/a:elfutils_project:elfutils
+Maintainer: Luiz Angelo Daros de Luca <luizluca@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 94257
+Description: ELF manipulation libraries (libelf)
+
+Package: libext2fs2
+Version: 1.47.3-r1
+Depends: libblkid1, libc, libcomerr0, libss2, libuuid1
+Provides: libext2fs, libext2fs-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: http://e2fsprogs.sourceforge.net/
+ABIVersion: 2
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_cortex-a53
+Installed-Size: 399293
+Description: libext2fs is a library which can access ext2, ext3 and ext4 filesystems.
+
+Package: libgmp10
+Version: 6.3.0-r2
+Depends: libc
+Provides: libgmp, libgmp-any
+Source: feeds/base/libs/gmp
+License: GPL-2.0-or-later
+Section: libs
+URL: http://gmplib.org/
+ABIVersion: 10
+CPE-ID: cpe:/a:gmplib:gmp
+Architecture: aarch64_cortex-a53
+Installed-Size: 434305
+Description: GMP is a free library for arbitrary precision arithmetic, operating on signed integers, rational numbers, and floating point numbers.
+
+Package: libiwinfo-data
+Version: 2026.12.16~fddb8642-r1
+Depends: libc
+Provides: libiwinfo-data-any
+Source: feeds/base/network/utils/iwinfo
+License: GPL-2.0
+Section: opt
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 19109
+Description: libiwinfo Lua binding
+
+Package: libiwinfo20230701
+Version: 2026.12.16~fddb8642-r1
+Depends: libc, libiwinfo-data, libnl-tiny1, libubus20251202, libuci20250120
+Provides: libiwinfo, libiwinfo-any
+Source: feeds/base/network/utils/iwinfo
+License: GPL-2.0
+Section: libs
+ABIVersion: 20230701
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 65620
+Description: Wireless information library with simplified API for nl80211 and wext driver interfaces.
+
+Package: libjson-c5
+Version: 0.18-r1
+Depends: libc
+Provides: libjson-c, libjson-c-any
+Source: feeds/base/libs/libjson-c
+License: MIT
+Section: libs
+URL: https://json-c.github.io/json-c/
+ABIVersion: 5
+CPE-ID: cpe:/a:json-c:json-c
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 73834
+Description: This package contains a library for javascript object notation backends.
+
+Package: libjson-script20260213
+Version: 2026.11.02~ff13b89e-r1
+Depends: libc, libubox20260213
+Provides: libjson-script, libjson-script-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: utils
+ABIVersion: 20260213
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12337
+Description: Minimalistic JSON based scripting engine
+
+Package: liblua5.1.5
+Version: 5.1.5-r11
+Depends: libc
+Provides: liblua, liblua-any
+Source: feeds/base/utils/lua
+License: MIT
+Section: libs
+URL: https://www.lua.org/
+ABIVersion: 5.1.5
+CPE-ID: cpe:/a:lua:lua
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 172060
+Description: Lua is a powerful light-weight programming language designed for extending applications. Lua is also frequently used as a general-purpose, stand-alone language. Lua is free software. This package contains the Lua shared libraries, needed by other programs.
+
+Package: libmnl0
+Version: 1.0.5-r1
+Depends: libc
+Provides: libmnl, libmnl-any
+Source: feeds/base/libs/libmnl
+License: LGPL-2.1+
+Section: libs
+URL: http://www.netfilter.org/projects/libmnl/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:libmnl
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20528
+Description: libmnl is a minimalistic user-space library oriented to Netlink developers. There are a lot of common tasks in parsing, validating, constructing of both the Netlink header and TLVs that are repetitive and easy to get wrong. This library aims to provide simple helpers that allows you to re-use code and to avoid re-inventing the wheel. The main features of this library are: . * Small: the shared library requires around 30KB for an x86-based computer. . * Simple: this library avoids complexity and elaborated abstractions that tend to hide Netlink details. . * Easy to use: the library simplifies the work for Netlink-wise developers. It provides functions to make socket handling, message building, validating, parsing and sequence tracking, easier. . * Easy to re-use: you can use the library to build your own abstraction layer on top of this library. . * Decoupling: the interdependency of the main bricks that compose the library is reduced, i.e. the library provides many helpers, but the programmer is not forced to use them.
+
+Package: libmount1
+Version: 2.41.5-r1
+Depends: libblkid1, libc
+Provides: libmount, libmount-any
+Source: feeds/base/utils/util-linux
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_cortex-a53
+Installed-Size: 397978
+Description: The libmount library is used to parse /etc/fstab, /etc/mtab and /proc/self/mountinfo files, manage the mtab file, evaluate mount options...
+
+Package: libncurses6
+Version: 6.4-r3
+Depends: libc, terminfo
+Provides: libncurses, libncurses-any, libncursesw, libncursesw6=6.4-r3
+Source: feeds/base/libs/ncurses
+License: MIT
+Section: libs
+URL: http://www.gnu.org/software/ncurses/
+ABIVersion: 6
+CPE-ID: cpe:/a:gnu:ncurses
+Architecture: aarch64_cortex-a53
+Installed-Size: 416566
+Description: Terminal handling library (Unicode)
+
+Package: libnetfilter-conntrack3
+Version: 1.1.0-r1
+Depends: kmod-nf-conntrack-netlink, libc, libmnl0, libnfnetlink0
+Provides: libnetfilter-conntrack, libnetfilter-conntrack-any
+Source: feeds/base/libs/libnetfilter-conntrack
+License: GPL-2.0-or-later
+Section: libs
+URL: http://www.netfilter.org/projects/libnetfilter_conntrack/
+ABIVersion: 3
+CPE-ID: cpe:/a:netfilter:libnetfilter_conntrack
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 105337
+Description: libnetfilter_conntrack is a userspace library providing a programming interface (API) to the in-kernel connection tracking state table. The library libnetfilter_conntrack has been previously known as libnfnetlink_conntrack and libctnetlink. This library is currently used by conntrack-tools among many other applications.
+
+Package: libnettle8
+Version: 3.10.2-r1
+Depends: libc, libgmp10
+Provides: libnettle, libnettle-any
+Source: feeds/base/libs/nettle
+License: GPL-2.0-or-later
+Section: libs
+URL: https://www.lysator.liu.se/~nisse/nettle/
+ABIVersion: 8
+CPE-ID: cpe:/a:nettle_project:nettle
+Architecture: aarch64_cortex-a53
+Installed-Size: 606398
+Description: GNU crypto library
+
+Package: libnfnetlink0
+Version: 1.0.2-r1
+Depends: libc
+Provides: libnfnetlink, libnfnetlink-any
+Source: feeds/base/libs/libnfnetlink
+License: GPL-2.0+
+Section: libs
+URL: http://netfilter.org/projects/libnfnetlink/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:libnfnetlink
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 24604
+Description: libnfnetlink is is the low-level library for netfilter related kernel/userspace communication. It provides a generic messaging infrastructure for in-kernel netfilter subsystems (such as nfnetlink_log, nfnetlink_queue, nfnetlink_conntrack) and their respective users and/or management tools in userspace.
+
+Package: libnftnl11
+Version: 1.3.1-r1
+Depends: libc, libmnl0
+Provides: libnftnl, libnftnl-any
+Source: feeds/base/libs/libnftnl
+License: GPL-2.0-or-later
+Section: libs
+URL: http://www.netfilter.org/projects/libnftnl
+ABIVersion: 11
+CPE-ID: cpe:/a:netfilter:libnftnl
+Maintainer: Steven Barth <steven@midlink.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 202262
+Description: libnftnl is a userspace library providing a low-level netlink programming interface (API) to the in-kernel nf_tables subsystem.
+
+Package: libnl-core200
+Version: 3.12.0-r1
+Depends: libc, libpthread
+Provides: libnl-core, libnl-core-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: http://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: aarch64_cortex-a53
+Installed-Size: 106574
+Description: Common code for all netlink libraries
+
+Package: libnl-genl200
+Version: 3.12.0-r1
+Depends: libc, libnl-core200
+Provides: libnl-genl, libnl-genl-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: http://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: aarch64_cortex-a53
+Installed-Size: 21225
+Description: Generic Netlink Library Functions
+
+Package: libnl-route200
+Version: 3.12.0-r1
+Depends: libc, libnl-core200
+Provides: libnl-route, libnl-route-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: http://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: aarch64_cortex-a53
+Installed-Size: 566434
+Description: Routing Netlink Library Functions
+
+Package: libnl-tiny1
+Version: 2025.12.02~40493a65-r1
+Depends: libc
+Provides: libnl-tiny, libnl-tiny-any
+Source: feeds/base/libs/libnl-tiny
+License: LGPL-2.1
+Section: libs
+ABIVersion: 1
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 37475
+Description: This package contains a stripped down version of libnl
+
+Package: libopenssl-conf
+Version: 3.5.10-r2
+Depends: libc, libopenssl3
+Provides: libopenssl-conf-any
+Source: feeds/base/libs/openssl
+License: Apache-2.0
+Section: libs
+URL: https://www.openssl.org/
+CPE-ID: cpe:/a:openssl:openssl
+Maintainer: Eneas U de Queiroz <cotequeiroz@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 14417
+Description: The OpenSSL Project is a collaborative effort to develop a robust, commercial-grade, full-featured, and Open Source toolkit implementing the Transport Layer Security (TLS) protocol as well as a full-strength general-purpose cryptography library. This package installs the OpenSSL configuration file /etc/ssl/openssl.cnf.
+
+Package: libopenssl-devcrypto
+Version: 3.5.10-r2
+Depends: libc, libopenssl-conf, libopenssl3
+Provides: libopenssl-devcrypto-any
+Source: feeds/base/libs/openssl
+License: Apache-2.0
+Section: libs
+URL: https://www.openssl.org/
+CPE-ID: cpe:/a:openssl:openssl
+Maintainer: Eneas U de Queiroz <cotequeiroz@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 30460
+Description: This package adds an engine that enables hardware acceleration through the /dev/crypto kernel interface. See https://www.openssl.org/docs/man3.0/man5/config.html#Engine-Configuration and https://openwrt.org/docs/techref/hardware/cryptographic.hardware.accelerators The engine_id is "devcrypto"
+
+Package: libopenssl-legacy
+Version: 3.5.10-r2
+Depends: libc, libopenssl-conf, libopenssl3
+Provides: libopenssl-legacy-any
+Source: feeds/base/libs/openssl
+License: Apache-2.0
+Section: libs
+URL: https://www.openssl.org/
+CPE-ID: cpe:/a:openssl:openssl
+Maintainer: Eneas U de Queiroz <cotequeiroz@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 106726
+Description: The OpenSSL legacy provider supplies OpenSSL implementations of algorithms that have been deemed legacy. Such algorithms have commonly fallen out of use, have been deemed insecure by the cryptography community, or something similar. See https://www.openssl.org/docs/man3.0/man7/OSSL_PROVIDER-legacy.html
+
+Package: libopenssl3
+Version: 3.5.10-r2
+Depends: libc
+Provides: libopenssl, libopenssl-any
+Source: feeds/base/libs/openssl
+License: Apache-2.0
+Section: libs
+URL: https://www.openssl.org/
+ABIVersion: 3
+CPE-ID: cpe:/a:openssl:openssl
+Maintainer: Eneas U de Queiroz <cotequeiroz@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 6663104
+Description: The OpenSSL Project is a collaborative effort to develop a robust, commercial-grade, full-featured, and Open Source toolkit implementing the Transport Layer Security (TLS) protocol as well as a full-strength general-purpose cryptography library. This package contains the OpenSSL shared libraries, needed by other programs.
+
+Package: libpcap1
+Version: 1.10.7-r1
+Depends: libc
+Provides: libpcap, libpcap-any
+Source: feeds/base/libs/libpcap
+License: BSD-3-Clause
+Section: libs
+URL: http://www.tcpdump.org/
+ABIVersion: 1
+CPE-ID: cpe:/a:tcpdump:libpcap
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 238308
+Description: This package contains a system-independent library for user-level network packet capture.
+
+Package: libreadline8
+Version: 8.3-r1
+Depends: libc, libncursesw6
+Provides: libreadline, libreadline-any
+Source: feeds/base/libs/readline
+License: GPL-3.0-or-later
+Section: libs
+URL: http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html
+ABIVersion: 8
+CPE-ID: cpe:/a:gnu:readline
+Architecture: aarch64_cortex-a53
+Installed-Size: 373917
+Description: The Readline library provides a set of functions for use by applications that allow users to edit command lines as they are typed in. Both Emacs and vi editing modes are available. The Readline library includes additional functions to maintain a list of previously-entered command lines, to recall and perhaps reedit those lines, and perform csh-like history expansion on previous commands.
+
+Package: libsmartcols1
+Version: 2.41.5-r1
+Depends: libc, librt
+Provides: libsmartcols, libsmartcols-any
+Source: feeds/base/utils/util-linux
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_cortex-a53
+Installed-Size: 151619
+Description: The smartcols library is used to print tables and trees in a pretty way.
+
+Package: libss2
+Version: 1.47.3-r1
+Depends: libc, libcomerr0
+Provides: libss, libss-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: http://e2fsprogs.sourceforge.net/
+ABIVersion: 2
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_cortex-a53
+Installed-Size: 20534
+Description: This pacakge contains libss, a command-line interface parsing library bundled with e2fsprogs.
+
+Package: libubox20260213
+Version: 2026.11.02~ff13b89e-r1
+Depends: libc
+Provides: libubox, libubox-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: libs
+ABIVersion: 20260213
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 65658
+Description: Basic utility library
+
+Package: libubus-lua
+Version: 2026.06.28~24864e78-r2
+Depends: libc, liblua5.1.5, libubus20251202
+Provides: libubus-lua-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: libs
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20503
+Description: Lua binding for the OpenWrt RPC client
+
+Package: libubus20251202
+Version: 2026.06.28~24864e78-r2
+Depends: libc, libubox20260213
+Provides: libubus, libubus-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: libs
+ABIVersion: 20251202
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 28859
+Description: OpenWrt RPC client library
+
+Package: libuci20250120
+Version: 2025.12.02~66127cd7-r1
+Depends: libc, libubox20260213
+Provides: libuci, libuci-any
+Source: feeds/base/system/uci
+License: LGPL-2.1
+Section: libs
+ABIVersion: 20250120
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 41074
+Description: C library for the Unified Configuration Interface (UCI)
+
+Package: libuclient20201210
+Version: 2026.06.07~daad21fa-r1
+Depends: libc, libubox20260213
+Provides: libuclient, libuclient-any
+Source: feeds/base/libs/uclient
+License: ISC
+Section: libs
+ABIVersion: 20201210
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 24601
+Description: HTTP/1.1 client library
+
+Package: libucode20230711
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, libjson-c5
+Provides: libucode, libucode-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: libs
+ABIVersion: 20230711
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 180785
+Description: The libucode package provides the shared runtime library for the ucode interpreter.
+
+Package: libudebug
+Version: 2026.01.16~875e1a7a
+Depends: libc, libubox20260213, libubus20251202
+Provides: libudebug-any
+Source: feeds/base/libs/udebug
+License: GPL-2.0
+Section: libs
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12359
+Description: udebug client library
+
+Package: libustream-openssl20201210
+Version: 2026.03.01~99f1c0db-r2
+Depends: libc, libopenssl3, libubox20260213
+Provides: libustream-openssl, libustream-openssl-any
+Source: feeds/base/libs/ustream-ssl
+License: ISC
+Section: libs
+ABIVersion: 20201210
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 16409
+Description: ustream SSL Library (openssl)
+
+Package: libuuid1
+Version: 2.41.5-r1
+Depends: libc, librt
+Provides: libuuid, libuuid-any
+Source: feeds/base/utils/util-linux
+License: BSD-3-Clause
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_cortex-a53
+Installed-Size: 28776
+Description: The UUID library is used to generate unique identifiers for objects that may be accessible beyond the local system. This library generates UUIDs compatible with those created by the Open Software Foundation (OSF) Distributed Computing Environment (DCE) utility.
+
+Package: logd
+Version: 2025.10.30~6f78fa49-r1
+Depends: libblobmsg-json20260213, libc, libubox20260213, libubus20251202, libudebug
+Provides: logd-any
+Source: feeds/base/system/ubox
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 36295
+Description: OpenWrt system log implementation
+
+Package: lsblk
+Version: 2.41.5-r1
+Depends: libblkid1, libc, libmount1, libncurses6, libsmartcols1
+Provides: lsblk-any
+Source: feeds/base/utils/util-linux
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_cortex-a53
+Installed-Size: 200735
+Description: lsblk lists information about all or the specified block devices
+
+Package: lua
+Version: 5.1.5-r11
+Depends: libc, liblua5.1.5
+Provides: lua-any
+Source: feeds/base/utils/lua
+License: MIT
+Section: lang
+URL: https://www.lua.org/
+CPE-ID: cpe:/a:lua:lua
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12328
+Description: Lua is a powerful light-weight programming language designed for extending applications. Lua is also frequently used as a general-purpose, stand-alone language. Lua is free software. This package contains the Lua language interpreter.
+
+Package: luci-app-lumen
+Version: 1.2.1-r11
+Depends: ca-bundle, libc, libjson-c5, libopenssl3, libuci20250120, luci-base, nftables-json
+Provides: luci-app-lumen-any
+Source: feeds/base/fxfall/luci-app-lumen
+License: MIT
+Section: luci
+Architecture: aarch64_cortex-a53
+Installed-Size: 298930
+Description: Ultra-lightweight pure-C11 replacement for Lucky with modern LuCI 25.12 management (DDNS, SSL Certificates, Reverse Proxy, Port Forwarding, Service & Backup, zero extra web port) and .tar.gz backup/restore. Reuses firmware builtin OpenSSL 3 / libuci / libjson-c / nftables with zero extra library or kmod-nft-fib dependencies. Supports LAN IPv4 -> Public IPv6 port relay (epoll + splice zero-copy TCP & stateful UDP), pure nftables WAN/Hairpin DNAT & IPv6 forward/DNAT66 (preserving NPU flowtable offload), OpenSSL 3 SNI / HTTP / HTTPS / WebSocket reverse proxy with IP/CIDR Whitelist & Blacklist, 22 native DNS providers + Callback DDNS, and RFC 8555 ACME v2 auto-renewal.
+
+Package: luci-app-zmesh
+Version: 1.1.0-r33
+Depends: libc, luci-base, rpcd-mod-ucode, ucode-mod-nl80211, zmesh-ctl, zmeshd
+Provides: luci-app-zmesh-any
+Source: feeds/base/fxfall/zmesh/luci-app-zmesh
+License: GPL-2.0-only
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 629517
+Description: LuCI support for ZMesh (OpenWrt 25.12)
+
+Package: luci-app-zte-iptv
+Version: 2.0.0-r28
+Depends: kmod-nft-bridge, libc, luci-base, zte-iptv-msd, zte-iptv-omcproxy
+Provides: luci-app-zte-iptv-any
+Source: feeds/base/zte/luci-app-zte-iptv
+License: GPL-2.0-only
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 277408
+Description: LuCI Support for ZTE Dedicated IPTV (Bridge / Pure-fw4 OMCProxy / MSD Hub)
+
+Package: luci-app-zte-pon
+Version: 3.0.0-r45
+Depends: libc, luci-base, zte-pon-tools
+Provides: luci-app-zte-pon-any
+Source: feeds/base/zte/luci-app-zte-pon
+License: GPL-2.0-only
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 315515
+Description: LuCI Support for ZTE ZX279133 Native PON v3.0
+
+Package: luci-app-zte-sqm
+Version: 2.3.0-r12
+Depends: libc, luci-base, sqm-npu-policy
+Provides: luci-app-zte-sqm-any
+Source: feeds/base/zte/luci-app-zte-sqm
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 417685
+Description: Zero-builtin NPU SQM v6.1: zero-loss L4S PLCR Yellow -> ECN CE, two-stage Color-Aware H-QoS PCQ, inline QUIC v1/v2 SNI, SDT29 Elephant/PCDN closed-loop demotion, and 8-queue SP/DWRR
+
+Package: luci-i18n-zmesh-zh-cn
+Version: 26.364.64726~b72fa63
+Depends: libc, luci-app-zmesh
+Provides: luci-i18n-zmesh-zh-cn-any
+Source: feeds/base/fxfall/zmesh/luci-app-zmesh
+License: GPL-2.0-only
+Section: luci
+URL: https://github.com/fxfall/zmesh
+Maintainer: fxfall <https://github.com/fxfall/zmesh>
+Architecture: all
+Installed-Size: 52337
+Description: Translation for luci-app-zmesh - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-zte-iptv-zh-cn
+Version: 26.360.74178~822a6ea
+Depends: libc, luci-app-zte-iptv
+Provides: luci-i18n-zte-iptv-zh-cn-any
+Source: feeds/base/zte/luci-app-zte-iptv
+License: GPL-2.0-only
+Section: luci
+Architecture: all
+Installed-Size: 3623
+Description: Translation for luci-app-zte-iptv - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-zte-pon-zh-cn
+Version: 26.364.64726~865d416
+Depends: libc, luci-app-zte-pon
+Provides: luci-i18n-zte-pon-zh-cn-any
+Source: feeds/base/zte/luci-app-zte-pon
+License: GPL-2.0-only
+Section: luci
+Architecture: all
+Installed-Size: 35037
+Description: Translation for luci-app-zte-pon - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-zte-sqm-zh-cn
+Version: 26.363.62488~669a51d
+Depends: libc, luci-app-zte-sqm
+Provides: luci-i18n-zte-sqm-zh-cn-any
+Source: feeds/base/zte/luci-app-zte-sqm
+Section: luci
+Architecture: all
+Installed-Size: 88089
+Description: Translation for luci-app-zte-sqm - 简体中文 (Simplified Chinese)
+
+Package: netifd
+Version: 2026.02.26~cbb83a18-r4
+Depends: jshn, libc, libnl-tiny1, libubox20260213, libubus20251202, libuci20250120, libudebug, ubus, ubusd, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, ucode-mod-uloop
+Provides: netifd-any
+Source: feeds/base/network/config/netifd
+License: GPL-2.0
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 269382
+Description: OpenWrt Network Interface Configuration Daemon
+
+Package: nftables-json
+Version: 1.1.6-r2
+Depends: jansson4, kmod-nft-core, libc, libnftnl11
+Provides: nftables=1.1.6-r2, nftables-json-any
+Source: feeds/base/network/utils/nftables
+License: GPL-2.0
+Section: net
+URL: http://netfilter.org/projects/nftables/
+Architecture: aarch64_cortex-a53
+Installed-Size: 816108
+Description: nftables userspace utility with JSON support
+
+Package: nnp-firmware
+Version: 3.4.0-r4
+Depends: libc
+Provides: nnp-firmware-any
+Source: feeds/base/firmware/zte
+License: LicenseRef-ZWRT-NNP-Firmware
+Section: firmware
+Architecture: aarch64_cortex-a53
+Installed-Size: 482470
+Description: Independently developed precompiled NNP runtime microcode binaries for kmod-nnp across ZX279133 and ZX279132 (/lib/firmware/nnp/{LICENSE.nnp-firmware,SHA256SUMS} and /lib/firmware/nnp/<chip>/{nnp.bin,nnp-eth.bin,SHA256SUMS}), loaded by the GPL-2.0-only kernel driver via request_firmware(). Redistributed in binary form under LicenseRef-ZWRT-NNP-Firmware (see LICENSE.nnp-firmware).
+
+Package: npu-qos
+Version: 4
+Depends: kmod-nnp, libc, zte-core
+Provides: npu-qos-any
+Source: feeds/base/zte/npu-qos
+License: GPL-2.0-only
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 12269
+Description: Standalone native C11 ioctl control client (/usr/sbin/npu-qos) for the ZX279133/ZX279132 managed NPU USCH/SSCH shaper API across SR1010 and PON ONUs.
+
+Package: odhcp6c
+Version: 2026.06.27~10a52220-r4
+Depends: libc, libubox20260213, libubus20251202
+Provides: odhcp6c-any
+Source: feeds/base/network/ipv6/odhcp6c
+License: GPL-2.0
+Section: net
+Maintainer: Álvaro Fernández Rojas <noltari@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 91214
+Description: Embedded DHCPv6-client for OpenWrt
+
+Package: odhcpd-ipv6only
+Version: 2026.12.14~f2d9ebda-r4
+Depends: libc, libjson-c5, libnl-tiny1, libubox20260213, libubus20251202, libuci20250120
+Provides: odhcpd-ipv6only-any
+Source: feeds/base/network/services/odhcpd
+License: GPL-2.0
+Section: net
+Maintainer: Álvaro Fernández Rojas <noltari@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 115108
+Description: odhcpd is a daemon for serving and relaying IP management protocols to configure clients and downstream routers. It tries to follow the RFC 6204 requirements for IPv6 home routers. This is a variant with support for RA and DHCPv6. It can also be used to relay RA, DHCPv6 and NDP messages between routed (non-bridged) interfaces in case no delegated prefixes are available.
+
+Package: openssl-util
+Version: 3.5.10-r2
+Depends: libc, libopenssl-conf, libopenssl3
+Provides: openssl-util-any
+Source: feeds/base/libs/openssl
+License: Apache-2.0
+Section: utils
+URL: https://www.openssl.org/
+CPE-ID: cpe:/a:openssl:openssl
+Maintainer: Eneas U de Queiroz <cotequeiroz@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 993237
+Description: The OpenSSL Project is a collaborative effort to develop a robust, commercial-grade, full-featured, and Open Source toolkit implementing the Transport Layer Security (TLS) protocol as well as a full-strength general-purpose cryptography library. This package contains the OpenSSL command-line utility.
+
+Package: openwrt-keyring
+Version: 2025.12.11~14e1f88b-r1
+Depends: libc
+Provides: lede-keyring=2025.12.11~14e1f88b-r1, openwrt-keyring-any
+Source: feeds/base/system/openwrt-keyring
+License: GPL-2.0
+Section: base
+URL: https://openwrt.org/docs/guide-user/security/signatures
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 424
+Description: The keyring of with the developer using and gpg public keys.
+
+Package: ppp
+Version: 2.5.2-r7
+Depends: kmod-mppe, kmod-ppp, libc, shellsync
+Provides: ppp-any
+Source: feeds/base/network/services/ppp
+License: BSD-4-Clause
+Section: net
+URL: https://ppp.samba.org/
+CPE-ID: cpe:/a:point-to-point_protocol_project:point-to-point_protocol
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 324855
+Description: This package contains the PPP (Point-to-Point Protocol) daemon.
+
+Package: ppp-mod-pppoe
+Version: 2.5.2-r7
+Depends: kmod-pppoe, libc
+Provides: ppp-mod-pppoe-any
+Source: feeds/base/network/services/ppp
+License: BSD-4-Clause
+Section: net
+URL: https://ppp.samba.org/
+CPE-ID: cpe:/a:point-to-point_protocol_project:point-to-point_protocol
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 29879
+Description: This package contains a PPPoE (PPP over Ethernet) plugin for ppp.
+
+Package: procd
+Version: 2026.03.13~58eb263d-r2
+Depends: jshn, libblobmsg-json20260213, libc, libjson-c5, libjson-script20260213, libubox20260213, libubus20251202, libudebug, ubox, ubus, ubusd
+Provides: procd-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 157822
+Description: OpenWrt system process manager
+
+Package: procd-seccomp
+Version: 2026.03.13~58eb263d-r2
+Depends: libblobmsg-json20260213, libc, libubox20260213
+Provides: procd-seccomp-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 45147
+Description: OpenWrt process seccomp helper + utrace
+
+Package: procd-ujail
+Version: 2026.03.13~58eb263d-r2
+Depends: libblobmsg-json20260213, libc, libubox20260213, libubus20251202, libuci20250120
+Provides: procd-ujail-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 95301
+Description: OpenWrt process jail helper
+
+Package: prplmesh
+Version: 6.2.0-r3
+Depends: getopt, libc, libjson-c5, libnl-core200, libnl-genl200, libnl-route200, libopenssl3, libpthread, librt, libstdcpp6, libubox20260213, libubus20251202, libuci20250120, ubus
+Provides: prplmesh-any
+Source: feeds/base/fxfall/zmesh-prplmesh/prplmesh
+License: BSD-2-Clause-Patent BSD-3-Clause ISC MIT
+Section: net
+URL: https://gitlab.com/prpl-foundation/prplmesh/prplMesh
+Maintainer: Fall <fallfx@outlook.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 18295513
+Description: prplMesh EasyMesh controller and agent built for stock OpenWrt. It talks to the hostapd instances of the installed wpad over their UNIX control sockets through a small bundled control-interface client; it does not bundle, build or replace hostapd.
+
+Package: prplmesh-helper
+Version: 1.1.0-r2
+Depends: jsonfilter, libc, prplmesh, tcpdump, ubus
+Provides: prplmesh-helper-any
+Source: feeds/base/fxfall/zmesh-prplmesh/prplmesh-helper
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/fxfall/zmesh-prplmesh
+Maintainer: Fall <fallfx@outlook.com>
+Architecture: all
+Installed-Size: 29565
+Description: Companion helper scripts for running stock OpenWrt prplMesh on mac80211 wireless targets. Provides automatic wired EasyMesh Agent adoption on reset/boot and prplmesh-ctl for switching between EasyMesh Agent, Controller, and standalone router modes. For full EasyMesh and WPS support, install a full wpad variant such as wpad-openssl, wpad-mbedtls, or wpad-wolfssl (replacing wpad-basic-*).
+
+Package: resolveip
+Version: 2
+Depends: libc
+Provides: resolveip-any
+Source: feeds/base/network/utils/resolveip
+License: GPL-2.0
+Section: utils
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 4078
+Description: This package contains the small resolveip utility which can be used by scripts to turn host names into numeric IP addresses. It supports IPv4 and IPv6 resolving and has a configurable timeout to guarantee a certain maximum runtime in case of slow or defunct DNS servers.
+
+Package: rpcd
+Version: 2026.10.04~d99f703e-r1
+Depends: libblobmsg-json20260213, libc, libjson-c5, libubox20260213, libubus20251202, libuci20250120
+Provides: rpcd-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 63178
+Description: This package provides the UBUS RPC backend server to expose various functionality to frontend programs via JSON-RPC.
+
+Package: rpcd-mod-file
+Version: 2026.10.04~d99f703e-r1
+Depends: libc, libubox20260213, libubus20251202, rpcd
+Provides: rpcd-mod-file-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20680
+Description: Provides ubus calls for file and directory operations.
+
+Package: rpcd-mod-iwinfo
+Version: 2026.10.04~d99f703e-r1
+Depends: libc, libiwinfo20230701>=2023.01.21, libubox20260213, libubus20251202, rpcd
+Provides: rpcd-mod-iwinfo-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20706
+Description: Provides ubus calls for accessing iwinfo data.
+
+Package: rpcd-mod-ucode
+Version: 2026.10.04~d99f703e-r1
+Depends: libc, libubox20260213, libubus20251202, libucode20230711, rpcd
+Provides: rpcd-mod-ucode-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20609
+Description: Allows implementing plugins using ucode scripts.
+
+Package: shellsync
+Version: 0.2-r2
+Depends: kmod-macvlan, libc, libpthread
+Provides: shellsync-any
+Source: feeds/base/network/services/shellsync
+Section: opt
+Architecture: aarch64_cortex-a53
+Installed-Size: 65662
+Description: A tool to sync different shell scripts.Based on syncppp patch by morfast.
+
+Package: sqm-npu-policy
+Version: 42
+Depends: libc, libubox20260213, libubus20251202, nftables, npu-qos, zte-core
+Provides: sqm-npu-policy-any
+Source: feeds/base/zte/sqm-npu-policy
+License: GPL-2.0-only
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 213767
+Description: Unified ZX279133/ZX279132 NPU hardware SQM v6.1 backend with zero-loss L4S PLCR Yellow -> ECN CE, two-stage Color-Aware H-QoS, inline QUIC SNI, C11 control plane (/usr/sbin/sqm-npu-ctl) and autorate daemon (/usr/sbin/sqm-npu-autorate).
+
+Package: tcpdump
+Version: 4.99.6-r1
+Depends: libc, libpcap1
+Provides: tcpdump-any
+Source: feeds/base/network/utils/tcpdump
+License: BSD-3-Clause
+Section: net
+URL: http://www.tcpdump.org/
+CPE-ID: cpe:/a:tcpdump:tcpdump
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 906876
+Description: Network monitoring and data acquisition tool
+
+Package: terminfo
+Version: 6.4-r3
+Depends: libc
+Provides: terminfo-any
+Source: feeds/base/libs/ncurses
+License: MIT
+Section: libs
+URL: http://www.gnu.org/software/ncurses/
+CPE-ID: cpe:/a:gnu:ncurses
+Architecture: aarch64_cortex-a53
+Installed-Size: 37171
+Description: Terminal Info Database (ncurses)
+
+Package: ubox
+Version: 2025.10.30~6f78fa49-r1
+Depends: libc, libubox20260213, libubus20251202, libuci20250120, ubus, ubusd
+Provides: ubox-any
+Source: feeds/base/system/ubox
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 46660
+Description: OpenWrt system helper toolbox
+
+Package: ubus
+Version: 2026.06.28~24864e78-r2
+Depends: libblobmsg-json20260213, libc, libubus20251202, ubusd
+Provides: ubus-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 16410
+Description: OpenWrt RPC client utility
+
+Package: ubusd
+Version: 2026.06.28~24864e78-r2
+Depends: libblobmsg-json20260213, libc, libubox20260213
+Provides: ubusd-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 33021
+Description: OpenWrt RPC daemon
+
+Package: uci
+Version: 2025.12.02~66127cd7-r1
+Depends: libc, libuci20250120
+Provides: uci-any
+Source: feeds/base/system/uci
+License: LGPL-2.1
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20706
+Description: Utility for the Unified Configuration Interface (UCI)
+
+Package: uclient-fetch
+Version: 2026.06.07~daad21fa-r1
+Depends: libc, libuclient20201210
+Provides: uclient-fetch-any, wget-any
+Source: feeds/base/libs/uclient
+License: ISC
+Section: net
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20625
+Description: Tiny wget replacement using libuclient
+
+Package: ucode
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, libucode20230711
+Provides: ucode-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 16389
+Description: ucode is a tiny script interpreter featuring an ECMAScript oriented script language and Jinja-inspired templating.
+
+Package: ucode-mod-digest
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, ucode
+Provides: ucode-mod-digest-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 40994
+Description: The digest module allows ucode scripts to use libmd digests.
+
+Package: ucode-mod-fs
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, ucode
+Provides: ucode-mod-fs-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 36887
+Description: The filesystem plugin module allows interaction with the local file system.
+
+Package: ucode-mod-log
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, libubox20260213, ucode
+Provides: ucode-mod-log-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12312
+Description: The log plugin module provides access to the syslog and libubox ulog APIs.
+
+Package: ucode-mod-math
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, ucode
+Provides: ucode-mod-math-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 16409
+Description: The math plugin provides access to various <math.h> procedures.
+
+Package: ucode-mod-nl80211
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, libnl-tiny1, libubox20260213, ucode
+Provides: ucode-mod-nl80211-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 65565
+Description: The nl80211 plugin provides access to the Linux wireless 802.11 netlink API.
+
+Package: ucode-mod-rtnl
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, libnl-tiny1, libubox20260213, ucode
+Provides: ucode-mod-rtnl-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 73754
+Description: The rtnl plugin provides access to the Linux routing netlink API.
+
+Package: ucode-mod-ubus
+Version: 2026.07.09~b885dd0f-r6
+Depends: libblobmsg-json20260213, libc, libubus20251202, ucode
+Provides: ucode-mod-ubus-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 45105
+Description: The ubus module allows ucode template scripts to enumerate and invoke ubus procedures.
+
+Package: ucode-mod-uci
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, libuci20250120, ucode
+Provides: ucode-mod-uci-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20560
+Description: The uci module allows templates to read and modify uci configuration.
+
+Package: ucode-mod-uloop
+Version: 2026.07.09~b885dd0f-r6
+Depends: libc, libubox20260213, ucode
+Provides: ucode-mod-uloop-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Architecture: aarch64_cortex-a53
+Installed-Size: 24602
+Description: The uloop module allows ucode scripts to interact with OpenWrt uloop event loop implementation.
+
+Package: uhttpd
+Version: 2026.11.05~93b05e0b-r4
+Depends: libblobmsg-json20260213, libc, libjson-c5, libjson-script20260213, libubox20260213
+Provides: uhttpd-any
+Source: feeds/base/network/services/uhttpd
+License: ISC
+Section: net
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 75136
+Description: uHTTPd is a tiny single threaded HTTP server with TLS, CGI and Lua support. It is intended as a drop-in replacement for the Busybox HTTP daemon.
+
+Package: uhttpd-mod-ubus
+Version: 2026.11.05~93b05e0b-r4
+Depends: libblobmsg-json20260213, libc, libubus20251202, uhttpd
+Provides: uhttpd-mod-ubus-any
+Source: feeds/base/network/services/uhttpd
+License: ISC
+Section: net
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20870
+Description: The ubus plugin adds a HTTP/JSON RPC proxy for ubus and publishes the session.* namespace and procedures.
+
+Package: uhttpd-mod-ucode
+Version: 2026.11.05~93b05e0b-r4
+Depends: libc, libucode20230711, uhttpd
+Provides: uhttpd-mod-ucode-any
+Source: feeds/base/network/services/uhttpd
+License: ISC
+Section: net
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12443
+Description: The ucode plugin adds a CGI-like ucode runtime interface to uHTTPd.
+
+Package: urandom-seed
+Version: 3
+Depends: getrandom, libc
+Provides: urandom-seed-any
+Source: feeds/base/system/urandom-seed
+License: GPL-2.0-only
+Section: base
+URL: https://openwrt.org/
+Architecture: aarch64_cortex-a53
+Installed-Size: 1400
+Description: /etc/urandom.seed handling for OpenWrt
+
+Package: urngd
+Version: 2025.10.03~f17e33d9-r1
+Depends: libc, libubox20260213
+Provides: urngd-any
+Source: feeds/base/system/urngd
+License: GPL-2.0 BSD-3-Clause
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 20693
+Description: urngd is OpenWrt's micro non-physical true random number generator based on timing jitter. Using the Jitter RNG core, the rngd provides an entropy source that feeds into the Linux /dev/random device if its entropy runs low. It updates the /dev/random entropy estimator such that the newly provided entropy unblocks /dev/random. The seeding of /dev/random also ensures that /dev/urandom benefits from entropy. Especially during boot time, when the entropy of Linux is low, the Jitter RNGd provides a source of sufficient entropy.
+
+Package: usign
+Version: 2025.10.03~c4c72b1b-r1
+Depends: libc, libubox20260213
+Provides: usign-any
+Source: feeds/base/system/usign
+License: ISC
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20467
+Description: OpenWrt signature verification utility
+
+Package: wifi-scripts
+Version: 1.0-r4
+Depends: libc, netifd, ucode, ucode-mod-digest, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uci
+Provides: wifi-scripts-any
+Source: feeds/base/network/config/wifi-scripts
+License: GPL-2.0
+Section: utils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: all
+Installed-Size: 287728
+Description: A set of scripts that handle setup and configuration of Wi-Fi devices.
+
+Package: wireless-regdb
+Version: 2026.09.03-r1
+Depends: libc
+Provides: wireless-regdb-any
+Source: feeds/base/firmware/wireless-regdb
+License: ISC
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/wens/wireless-regdb.git/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: all
+Installed-Size: 6336
+Description: Wireless Regulatory Database
+
+Package: wpad-openssl
+Version: 2025.08.26~ca266cc2-r14
+Depends: hostapd-common=2025.08.26~ca266cc2-r14, libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Provides: hostapd=2025.08.26~ca266cc2-r14, wpa-supplicant=2025.08.26~ca266cc2-r14, wpad-openssl-any
+Source: feeds/base/network/services/hostapd
+License: BSD-3-Clause
+Section: net
+URL: https://w1.fi/
+CPE-ID: cpe:/a:w1.fi:hostapd
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1875542
+Description: This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS Authenticator and Supplicant
+
+Package: zlib
+Version: 1.3.2-r2
+Depends: libc
+Provides: zlib-any
+Source: feeds/base/libs/zlib
+License: Zlib
+Section: libs
+URL: http://www.zlib.net/
+CPE-ID: cpe:/a:zlib:zlib
+Architecture: aarch64_cortex-a53
+Installed-Size: 73790
+Description: zlib is a lossless data-compression library. This package includes the shared library.
+
+Package: zmesh-ctl
+Version: 1.1.0-r37
+Depends: libc
+Provides: zmesh-ctl-any
+Source: feeds/base/fxfall/zmesh/zmesh
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/fxfall/zmesh
+Architecture: aarch64_cortex-a53
+Installed-Size: 16366
+Description: ZMesh Cross-Platform JSON-RPC CLI
+
+Package: zmeshd
+Version: 1.1.0-r37
+Depends: ip-bridge, libc, ucode-mod-nl80211, zmeshd-ir=1.1.0-r37
+Provides: zmeshd-any
+Source: feeds/base/fxfall/zmesh/zmesh
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/fxfall/zmesh
+Architecture: aarch64_cortex-a53
+Installed-Size: 397279
+Description: Hardware-agnostic POSIX C11 Wi-Fi Mesh controller daemon (zmeshd) powered by zmeshd-ir, Linux AF_PACKET + BPF filtering, Unix Socket JSON-RPC, and generic roam.d hooks. Zero NPU coupling and zero hard dependency on zmesh-agent.
+
+Package: zmeshd-ir
+Version: 1.1.0-r37
+Depends: libc, libjson-c5, zlib, !zmeshd<1.1.0-r37
+Provides: zmeshd-ir-any
+Source: feeds/base/fxfall/zmesh/zmesh
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/fxfall/zmesh
+Architecture: aarch64_cortex-a53
+Installed-Size: 428791
+Description: Stateless bidirectional protocol & device-profile IR translator (libzmeshd_ir.so) supporting WFA EasyMesh R1-R3+ (IEEE 1905.1a), TP-Link TPDS (00:0A:EB), ZTE OEM (00:19:C6), ZML2, ZMesh-Ext v1 (02:5A:4D), agentless OpenWrt ubus-HTTP, and ASUS AiMesh (F8:32:E4). Supports compile-time pruning or dynamic .so modules.
+
+Package: zte-client-limits
+Version: 3.0-r13
+Depends: kmod-nnp, libc
+Provides: zte-client-limits-any
+Source: feeds/base/zte/zte-core
+License: GPL-2.0-only
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 12279
+Description: Standalone zero-libm native C11 hardware per-MAC rate limiter control tool (/usr/sbin/zte-client-limits) over /dev/nnp.
+
+Package: zte-core
+Version: 3.0-r13
+Depends: libc, zte-client-limits, zte-wan-ports
+Provides: zte-core-any
+Source: feeds/base/zte/zte-core
+License: GPL-2.0-only
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 40333
+Description: Minimal libztecore.a static SDK, /usr/sbin/zwrt-ppu-selftest hardware verification suite, and ~8 KiB execv compatibility shim for legacy scripts.
+
+Package: zte-iptv-msd
+Version: 1.0.0-r13
+Depends: libc
+Provides: zte-iptv-msd-any
+Source: feeds/base/zte/zte-iptv-msd
+License: GPL-2.0-only
+Section: net
+Maintainer: OpenWrt ZTE Port <dev@openwrt.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 66791
+Description: Ultra-lightweight C11 IPTV stream converter combining msd_lite shared ring-buffer & instant precache burst with rtp2httpd Telecom/Unicom FCC fast channel change, RTP depacketization, and RTSP unicast replay proxy.
+
+Package: zte-iptv-omcproxy
+Version: 1.0.0-r8
+Depends: libc
+Provides: zte-iptv-omcproxy-any
+Source: feeds/base/zte/zte-iptv-omcproxy
+License: GPL-2.0-only
+Section: net
+Maintainer: OpenWrt ZTE Port <dev@openwrt.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 38427
+Description: Zero-dependency C11 IGMPv1/v2/v3 and IPv6 MLDv1/v2 multicast proxy using Linux kernel MRT_INIT/MRT6_INIT multicast forwarding cache and native firewall4 (nftables) integration without legacy fw3 dependencies.
+
+Package: zte-nnp-wed-diag
+Version: 3.0.0-r3
+Depends: libc
+Provides: zte-nnp-wed-diag-any
+Source: feeds/base/kernel/zte-nnp-wed
+License: GPL-2.0-only
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 12278
+Description: ZTE NNP Standard WED/WOE Wi-Fi 6/7 Diagnostics & Conservation CLI
+
+Package: zte-pon-tools
+Version: 3.0-r34
+Depends: kmod-i2c-gpio, kmod-nnp, libc, libubox20260213, libubus20251202, zlib, zte-core
+Provides: zte-pon-tools-any
+Source: feeds/base/zte/zte-pon-tools
+License: GPL-2.0-only
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 414713
+Description: Memory-isolated native C11 GPON/XG-PON/XGS-PON/10G-EPON control stack over /dev/zte-pon: dedicated realtime OMCI/OAM daemon (/usr/sbin/zte-pond) and standalone <2ms CLI + Semtech/UX BOSA programmer (/usr/sbin/zte-ponctl, /usr/sbin/zte-pon-calibrate).
+
+Package: zte-wan-ports
+Version: 3.0-r13
+Depends: kmod-nnp, libc
+Provides: zte-wan-ports-any
+Source: feeds/base/zte/zte-core
+License: GPL-2.0-only
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 28691
+Description: Standalone zero-libm native C11 WAN/LAN hardware port topology synchronizer (/usr/libexec/zx279133-wan-ports and /usr/sbin/zte-wan-ports).
+
+Package: zte-wlan-caldata
+Version: 1.0.0-r6
+Depends: libc, zlib
+Provides: zte-mtwifi-support=1.0.0-r6, zte-wlan-caldata-any
+Source: feeds/base/zte/zte-wlan-caldata
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 26995
+Description: Read-only factory calibration extractor for MediaTek MT7916/MT7915 radios on ZTE ZX279133 / ZX279132 / ZX279131 ONUs. Extracts the 4 KiB per-unit EEPROM image from raw or JFFS2 "wlan" / "wlan_ext" / "usercfg" MTD partitions with JFFS2 CRC32 verification (including recovery of factory EEPROM fragments retained in truncated/zeroed OEM "caldata" JFFS2 files) and seeds board-unique 2.4 GHz / 5 GHz MAC addresses from "parameter tags" / "parameter-tags" / "wlan" / "wlan_ext" (raw or JFFS2 /paramtag TAGH0201) in RAM without modifying flash.
+
+Package: zx-sec-ctl
+Version: 1.1-r2
+Depends: libc
+Provides: zx-sec-ctl-any
+Source: feeds/base/zte/zx-sec-ctl
+License: GPL-2.0-only
+Section: utils
+Maintainer: OpenWrt ZTE Port <dev@openwrt.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 28655
+Description: Userspace C11 zero-copy SDK, NIST/RFC/SM4 KAT self-test, Queue 1 WC-arena batch benchmark, /dev/crypto cryptodev self-test & benchmark, and native Linux kTLS hardware offload verifier for the ZTE ZX279133 BTTL SEC cryptographic engine (/dev/zx279133-sec & /dev/crypto).
+
